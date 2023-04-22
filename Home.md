@@ -1,1 +1,1 @@
-Welcome to the kind-icon wiki!
+Some configuration ideas for `kind-icon`; see Pages.
